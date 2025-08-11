@@ -2,7 +2,10 @@
 
 # dependencies
 node_modules/
-
+ios/Pods/
+*.log
+.expo/
+.env
 # Expo
 .expo/
 dist/
